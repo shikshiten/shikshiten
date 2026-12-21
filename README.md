@@ -85,20 +85,6 @@
       <a href="https://github.com/theastranovaa/Nocus">Source</a> · <a href="https://github.com/shikshiten/nocus">Mirror</a>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>📝 <a href="https://github.com/shikshiten/beu_pyq">BEU PYQ</a></strong> <sub><code>Education</code></sub><br/>
-      <sub>Organized Bihar Engineering University previous year question papers and study resources for fast exam prep.</sub><br/><br/>
-      <code>Web</code> <code>Resources</code><br/>
-      <a href="https://github.com/shikshiten/beu_pyq">Source</a>
-    </td>
-    <td width="50%" valign="top">
-      <strong>⏱️ <a href="https://github.com/shikshiten/timera">Timera</a> &amp; <a href="https://github.com/shikshiten/Mobata">Mobata</a></strong> <sub><code>Utilities</code></sub><br/>
-      <sub>Lightweight utility apps and experiments alongside <a href="https://github.com/shikshiten/Engineering-Books">Engineering-Books</a>.</sub><br/><br/>
-      <code>Automation</code> <code>Apps</code><br/>
-      <a href="https://github.com/shikshiten/timera">Timera</a> · <a href="https://github.com/shikshiten/Mobata">Mobata</a>
-    </td>
-  </tr>
 </table>
 
 </div>
